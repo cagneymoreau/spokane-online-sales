@@ -1,5 +1,7 @@
 ---
 title: Product name
+# Subcategory heading on the Products page (optional)
+category: ""
 excerpt: One or two sentences for the catalog card.
 price: "$0.00"
 # available | coming_soon | sold_out

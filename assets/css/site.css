@@ -467,3 +467,6 @@ code {
   padding: 0.1em 0.35em;
   border-radius: 4px;
 }
+
+.category + .category { margin-top: 2.4rem; }
+.category-title { font-size: 1.35rem; margin: 0 0 1rem; }

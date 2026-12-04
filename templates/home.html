@@ -13,11 +13,7 @@
       <h2>Products</h2>
       <p class="lede">Each listing is a full product page: photos, description, manuals, and a Stripe checkout link when it is for sale.</p>
     </div>
-    <div class="cards">
-      {% for product in products %}
-        {% include "_product_card.html" %}
-      {% endfor %}
-    </div>
+    {% include "_product_groups.html" %}
     {% if products|length == 0 %}
       <p>No products yet. Run <code>./new-product.sh my-product</code>.</p>
     {% endif %}
@@ -27,10 +23,10 @@
 <section class="section section-alt">
   <div class="wrap split">
     <div class="prose">
-      <p class="eyebrow">Custom work</p>
-      <h2>Contract electronics design</h2>
-      <p>If you need a product designed rather than something off the shelf, we can help with schematic work, PCB layout, firmware, and small-run prototypes. Typical projects are sensors, measurement tools, and embedded controllers.</p>
-      <p><a class="btn" href="{{ url('/contract/') }}">See contract work</a></p>
+      <p class="eyebrow">Design work</p>
+      <h2>Do you have an idea for a product you'd like developed?</h2>
+      <p>Take it from idea to working prototype: schematic, PCB layout, firmware, and small-run builds. Start with a short description of what you have in mind.</p>
+      <p><a class="btn" href="{{ url('/contract/') }}">See design work</a></p>
     </div>
     <div class="prose">
       <p class="eyebrow">The company</p>

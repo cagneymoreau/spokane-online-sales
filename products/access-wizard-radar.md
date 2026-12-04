@@ -1,61 +1,71 @@
 ---
 title: Access Wizard Radar
-excerpt: Phone access, plus a radar that sees a vehicle at the gate, moving or stopped. No pavement cut. Your phone is still the key.
+category: Vehicle and pedestrian access and detection
+excerpt: "Phone access, plus a radar that sees a vehicle at the gate, moving or stopped. No pavement cut. Your phone is still the key. No cloud account."
 price: ""
 status: coming_soon
-image: /assets/images/products/access-wizard-radar/radar_scene.jpg
+image: /assets/images/products/access-wizard-radar/radar_with_phone.webp
 gallery:
-  - /assets/images/products/access-wizard-radar/radar_sidewalk.jpg
-  - /assets/images/products/access-wizard-radar/radar_house.jpg
-  - /assets/images/products/access-wizard-radar/radar_mounts.png
-  - /assets/images/products/access-wizard-radar/radar_sticker.png
+  - /assets/images/products/access-wizard-radar/radar_alone.webp
+  - /assets/images/products/access-wizard/family_all_three.webp
+  - /assets/images/products/access-wizard/family_where_it_goes.webp
+  - /assets/images/products/access-wizard/family_tune_every_detail.webp
+  - /assets/images/products/access-wizard/family_every_option.webp
+  - /assets/images/products/access-wizard/family_easy_and_expert.webp
 stripe_url: ""
 shipping: ""
 featured: false
 specs:
-  Power: 10–30 V, AC or DC
-  Sensor: Radar, zone 3 to 31 ft
-  Output: Dry relay, 1 A at 30 V
-  Connection: Power and relay, through a cable gland
-  Install: Outdoor box, beside the lane or overhead
-  Current: Coming soon
-  Size: Coming soon
-  Price: Coming soon
+  Power: "12–24 V AC or DC, either way round"
+  Sensor: "Radar. Zone 3 to 31 ft; beam about 5 ft wide at 20 ft"
+  Relay: "Dry SPDT, 1 A at 24 V AC or DC, fused. For a controller input, or resistive or inductive loads. No capacitive loads"
+  Radio: "Wi-Fi 2.4 GHz and Bluetooth Low Energy"
+  Connection: "Power and relay, through a cable gland"
+  Case: "ABS outdoor box, 160 × 110 × 90 mm, gasketed lid. Beside the drive or at the gate"
+  Temperature: "−20 to +70 °C"
+  Current: "Coming soon"
+  Price: "Coming soon"
 files:
-  - name: Cut sheet
-    path: /assets/files/access-wizard-radar/access-wizard-radar-cut-sheet.pdf
-    note: PDF
-  - name: Instructions (page 1 is the quick start)
-    path: /assets/files/access-wizard-radar/access-wizard-radar-instructions.pdf
-    note: PDF
-  - name: Install spec (ratings and required installation)
+  - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-radar/access-wizard-radar-install-spec.pdf
     note: PDF
-  - name: Safety first (read before you install)
+  - name: Safety (read before you install, ships in the box)
     path: /assets/files/access-wizard/access-wizard-safety-first.pdf
     note: PDF, all Access Wizard models
-  - name: Compliance
-    path: /assets/files/access-wizard/access-wizard-compliance.pdf
+  - name: Technical manual (every function, rating and how to install it)
+    path: /assets/files/access-wizard-radar/access-wizard-radar-technical-manual.pdf
+    note: PDF
+  - name: Product overview
+    path: /assets/files/access-wizard-radar/access-wizard-radar-advertising-page.pdf
+    note: PDF
+  - name: Warranty and returns
+    path: /assets/files/access-wizard/access-wizard-warranty-returns.pdf
     note: PDF, all Access Wizard models
 ---
 
-Vehicle detection with no loop to bury. Phone access, plus a radar that sees a vehicle at the gate, moving or stopped. No pavement cut. Your phone is still the key. No cloud account.
+## Vehicle detection with no loop to bury.
 
-The first picture is an illustration of the production unit: the outdoor junction box on a post beside the drive. The photos after it are field test units on our own driveway and street, in the test enclosure.
+## Designed for VPN use.
+
+Best used through your own VPN: access is secure, remote and reachable from the command line. Plain text and JSON over web requests, for scripts, and readable by AI tools.
+
+## AI as your assistant.
+
+AI viewable: an AI tool can review the settings and manuals and suggest. You set it up.
 
 ## What you get
 
-- **No subscription.** All features are free forever.
+- **No subscription.**
 - **Knows when a vehicle is there,** moving or stopped. Nothing to bury.
-- **Four ways to mount it.** Straight across one lane or two, angled at one lane to tell in from out, or overhead looking down.
-- **Counts vehicles.** Two-lane and angled single-lane mounts also count in and out.
+- **Two ways to mount.** Beside the drive looking across, or at the gate looking along the drive.
+- **Opens for a vehicle coming in.** At the gate it counts in, out and total.
 - **You set the zone,** from 3 ft to 31 ft. Nothing outside it opens the gate.
 - **Holds for a parked vehicle,** up to two hours. You can change it.
 - **Follows rain, snow and a wet drive,** so a change in the weather is not a vehicle.
 - **Phone is the key.** Wi-Fi or Bluetooth. Guest invites. Schedule open and closed hours.
-- **Gate controllers and electric strikes.** Highly compatible with both.
-- **Reach it from anywhere** through your own VPN, and send events to your own web address.
-- **Full AI compatibility.** Give your AI the unit's manual and settings. Ask it to set the unit up for you.
+- **Gate operators.** Wires to the operator's open input, where a push button would go.
+- **Remote reporting.** Send events to your own web address.
+- **AI viewable.** Plain-text settings an AI tool can review and explain. You upload changes over Wi-Fi. Fits in-house IT systems too.
 
 **Not a safety device.** The radar is for convenience. It must not be used as a safety, reversing or obstruction sensor. The gate keeps its own photo eyes and edge sensors. Read Safety first before you install.
 

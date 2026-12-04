@@ -24,7 +24,7 @@
       <nav aria-label="Primary">
         <a href="{{ url('/') }}" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a>
         <a href="{{ url('/products/') }}" {% if page.url.startswith("/products") %}aria-current="page"{% endif %}>Products</a>
-        <a href="{{ url('/contract/') }}" {% if page.url == "/contract/" %}aria-current="page"{% endif %}>Contract work</a>
+        <a href="{{ url('/contract/') }}" {% if page.url == "/contract/" %}aria-current="page"{% endif %}>Design work</a>
         <a href="{{ url('/contact/') }}" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a>
       </nav>
     </div>
@@ -45,7 +45,7 @@
       </div>
       <div>
         <p><a href="{{ url('/products/') }}">Products</a></p>
-        <p><a href="{{ url('/contract/') }}">Contract work</a></p>
+        <p><a href="{{ url('/contract/') }}">Design work</a></p>
         <p><a href="{{ url('/contact/') }}">Contact</a></p>
       </div>
     </div>

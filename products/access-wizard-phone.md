@@ -1,49 +1,59 @@
 ---
 title: Access Wizard Phone
-excerpt: Your phone is the key. Connect it to a gate or an electric strike door and it replaces the key or fob. No cloud account.
+category: Vehicle and pedestrian access and detection
+excerpt: "Connect it to a gate or an electric strike door. Allows custom access with Wi-Fi, Bluetooth, or other network access tools you bring. No cloud account."
 price: ""
 status: coming_soon
-image: /assets/images/products/access-wizard-phone/phone_hero.jpg
+image: /assets/images/products/access-wizard-phone/phone_with_phone.webp
 gallery:
-  - /assets/images/products/access-wizard-phone/phone_wires.jpg
-  - /assets/images/products/access-wizard-phone/wizard-keypad.jpg
-  - /assets/images/products/access-wizard-phone/case_closed.png
+  - /assets/images/products/access-wizard-phone/phone_alone.webp
+  - /assets/images/products/access-wizard/family_all_three.webp
+  - /assets/images/products/access-wizard/family_where_it_goes.webp
+  - /assets/images/products/access-wizard/family_tune_every_detail.webp
+  - /assets/images/products/access-wizard/family_every_option.webp
+  - /assets/images/products/access-wizard/family_easy_and_expert.webp
 stripe_url: ""
 shipping: ""
 featured: true
 specs:
-  Power: 10–30 V, AC or DC
-  Current: 150 mA peak. 10 mA in low-power Bluetooth
-  Output: Dry relay, 1 A at 30 V
-  Connection: 5 screw terminals
-  Size: About 94 × 52 × 32 mm
-  Install: Screw mount. Inside enclosure.
-  Price: Coming soon
+  Power: "12–24 V AC or DC, either way round"
+  Current: "150 mA peak. 10 mA in low-power Bluetooth"
+  Relay: "Dry SPDT, 1 A at 24 V AC or DC, fused. For a controller input, or resistive or inductive loads. No capacitive loads"
+  Radio: "Wi-Fi 2.4 GHz and Bluetooth Low Energy"
+  Terminal: "5 screw terminals, 5.08 mm, 26–14 AWG"
+  Case: "Printed PETG. Protected mounting: indoors or in an enclosure"
+  Temperature: "−20 to +70 °C"
 files:
-  - name: Cut sheet
-    path: /assets/files/access-wizard-phone/access-wizard-phone-cut-sheet.pdf
-    note: PDF
-  - name: Instructions (page 1 is the quick start)
-    path: /assets/files/access-wizard-phone/access-wizard-phone-instructions.pdf
-    note: PDF
-  - name: Install spec (ratings and required installation)
+  - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-phone/access-wizard-phone-install-spec.pdf
     note: PDF
-  - name: Safety first (read before you install)
+  - name: Safety (read before you install, ships in the box)
     path: /assets/files/access-wizard/access-wizard-safety-first.pdf
     note: PDF, all Access Wizard models
-  - name: Compliance
-    path: /assets/files/access-wizard/access-wizard-compliance.pdf
+  - name: Technical manual (every function, rating and how to install it)
+    path: /assets/files/access-wizard-phone/access-wizard-phone-technical-manual.pdf
+    note: PDF
+  - name: Product overview
+    path: /assets/files/access-wizard-phone/access-wizard-phone-advertising-page.pdf
+    note: PDF
+  - name: Warranty and returns
+    path: /assets/files/access-wizard/access-wizard-warranty-returns.pdf
     note: PDF, all Access Wizard models
 ---
 
-Your phone is the key.
+## Gate and door access by phone.
 
-Connect it to a gate or an electric strike door. It replaces the key or fob with your phone. No cloud account.
+## Designed for VPN use.
+
+Best used through your own VPN: access is secure, remote and reachable from the command line. Plain text and JSON over web requests, for scripts, and readable by AI tools.
+
+## AI as your assistant.
+
+AI viewable: an AI tool can review the settings and manuals and suggest. You set it up.
 
 ## What you get
 
-- **No subscription.** All features are free forever.
+- **No subscription.**
 - **Phone is the key.** Wi-Fi or Bluetooth. No app to install.
 - **Guest invites.** Send a Bluetooth invite. They tap Open. It expires, or you cancel it.
 - **Schedule.** Set open and closed hours.
@@ -52,5 +62,4 @@ Connect it to a gate or an electric strike door. It replaces the key or fob with
 - **Remote reporting.** Send the history to your own web address.
 - **A record.** See who opened it and when.
 - **Home Wi-Fi.** Join your home network if you like.
-- **Reach it from anywhere** through your own VPN. VPNs keep their security current far better than a small device can, and your AI can help you set one up.
-- **Full AI compatibility.** Give your AI the unit's manual and settings. Ask it to set the unit up for you.
+- **AI viewable.** Plain-text settings an AI tool can review and explain. You upload changes over Wi-Fi. Fits in-house IT systems too.

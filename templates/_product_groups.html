@@ -1,0 +1,11 @@
+{# Products grouped under their front-matter category. Products with no category come last, with no heading. #}
+{% for group in products | groupby("category", default="") | sort(attribute="grouper", reverse=true) %}
+  <section class="category">
+    {% if group.grouper %}<h2 class="category-title">{{ group.grouper }}</h2>{% endif %}
+    <div class="cards">
+      {% for product in group.list %}
+        {% include "_product_card.html" %}
+      {% endfor %}
+    </div>
+  </section>
+{% endfor %}

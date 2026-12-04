@@ -1,51 +1,61 @@
 ---
 title: Access Wizard Loop
-excerpt: Phone access, plus a buried loop that knows when a vehicle is there. Your phone is still the key.
+category: Vehicle and pedestrian access and detection
+excerpt: "Phone access, plus a buried loop that knows when a vehicle is there. Your phone is still the key. No cloud account."
 price: ""
 status: coming_soon
-image: /assets/images/products/access-wizard-loop/loop_hero.jpg
+image: /assets/images/products/access-wizard-loop/loop_with_phone.webp
 gallery:
-  - /assets/images/products/access-wizard-loop/loop_wires.jpg
-  - /assets/images/products/access-wizard-loop/loop_install_loops.png
-  - /assets/images/products/access-wizard-loop/loop_install_gate.png
-  - /assets/images/products/access-wizard-loop/blocking.jpg
+  - /assets/images/products/access-wizard-loop/loop_alone.webp
+  - /assets/images/products/access-wizard/family_all_three.webp
+  - /assets/images/products/access-wizard/family_where_it_goes.webp
+  - /assets/images/products/access-wizard/family_tune_every_detail.webp
+  - /assets/images/products/access-wizard/family_every_option.webp
+  - /assets/images/products/access-wizard/family_easy_and_expert.webp
 stripe_url: ""
 shipping: ""
 featured: false
 specs:
-  Power: 10–30 V, AC or DC
-  Loops: One loop or two loops
-  Output: Dry relay, 1 A at 30 V
-  Connection: 9 screw terminals
-  Install: Inside enclosure
-  Current: Coming soon
-  Size: Coming soon
-  Price: Coming soon
+  Power: "12–24 V AC or DC, either way round"
+  Loops: "One or two. 20 µH to 1.5 mH each, with lead-in"
+  Relay: "Dry SPDT, 1 A at 24 V AC or DC, fused. For a controller input, or resistive or inductive loads. No capacitive loads"
+  Radio: "Wi-Fi 2.4 GHz and Bluetooth Low Energy"
+  Terminal: "9 screw terminals, 5.08 mm, 26–14 AWG"
+  Case: "Printed PETG, 99 × 63 × 34 mm. Protected mounting: indoors or in an enclosure"
+  Temperature: "−20 to +70 °C"
+  Current: "Coming soon"
+  Price: "Coming soon"
 files:
-  - name: Cut sheet
-    path: /assets/files/access-wizard-loop/access-wizard-loop-cut-sheet.pdf
-    note: PDF
-  - name: Instructions (page 1 is the quick start)
-    path: /assets/files/access-wizard-loop/access-wizard-loop-instructions.pdf
-    note: PDF
-  - name: Install spec (ratings and required installation)
+  - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-loop/access-wizard-loop-install-spec.pdf
     note: PDF
-  - name: Safety first (read before you install)
+  - name: Safety (read before you install, ships in the box)
     path: /assets/files/access-wizard/access-wizard-safety-first.pdf
     note: PDF, all Access Wizard models
-  - name: Compliance
-    path: /assets/files/access-wizard/access-wizard-compliance.pdf
+  - name: Technical manual (every function, rating and how to install it)
+    path: /assets/files/access-wizard-loop/access-wizard-loop-technical-manual.pdf
+    note: PDF
+  - name: Product overview
+    path: /assets/files/access-wizard-loop/access-wizard-loop-advertising-page.pdf
+    note: PDF
+  - name: Warranty and returns
+    path: /assets/files/access-wizard/access-wizard-warranty-returns.pdf
     note: PDF, all Access Wizard models
 ---
 
-AI is your installer. This product is AI first. AI can install and control the product. So you don't have to.
+## Vehicle detection, phone access built in.
 
-Your driveway knows. Phone access, plus a buried loop that knows when a vehicle is there. Your phone is still the key. No cloud account.
+## Designed for VPN use.
+
+Best used through your own VPN: access is secure, remote and reachable from the command line. Plain text and JSON over web requests, for scripts, and readable by AI tools.
+
+## AI as your assistant.
+
+AI viewable: an AI tool can review the settings and manuals and suggest. You set it up.
 
 ## What you get
 
-- **No subscription.** All features are free forever.
+- **No subscription.**
 - **Knows when a vehicle is there.** One buried loop, or two.
 - **Isolated, differential loop input.** Surge protection built in.
 - **Sensitivity you control.** A boost keeps high-bed trucks detected.
@@ -53,8 +63,8 @@ Your driveway knows. Phone access, plus a buried loop that knows when a vehicle 
 - **In, out and inside.** The two-loop version counts vehicles and flags tailgaters.
 - **Neighbor-proof.** Pick a loop frequency so adjacent gates don't interfere.
 - **Phone is the key.** Wi-Fi or Bluetooth. Guest invites. Schedule open and closed hours.
-- **Gate controllers and electric strikes.** Highly compatible with both.
-- **Reach it from anywhere** through your own VPN, and send events to your own web address.
-- **Full AI compatibility.** Give your AI the unit's manual and settings. Ask it to set the unit up for you.
+- **Gate operators.** Wires to the operator's open input, where a push button would go.
+- **Remote reporting.** Send events to your own web address.
+- **AI viewable.** Plain-text settings an AI tool can review and explain. You upload changes over Wi-Fi. Fits in-house IT systems too.
 
 Everything else works like [Access Wizard Phone](/products/access-wizard-phone/).
