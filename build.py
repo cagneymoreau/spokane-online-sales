@@ -178,6 +178,10 @@ def main() -> None:
     if cname.exists():
         shutil.copy2(cname, OUT / "CNAME")
 
+    # Search engine ownership files (Google, Bing) must sit at the site root.
+    for proof in [*ROOT.glob("google*.html"), *ROOT.glob("BingSiteAuth.xml")]:
+        shutil.copy2(proof, OUT / proof.name)
+
     products = load_products()
 
     pages = {
