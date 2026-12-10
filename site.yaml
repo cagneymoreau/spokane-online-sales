@@ -11,3 +11,10 @@ email: hello@spokaneonlinesalesllc.com
 phone: ""
 location: Spokane, Washington
 formspree_id: ""
+
+# The person behind the company. Shown in the footer and in the search data.
+owner_name: Cagney Moreau
+owner_url: "https://cagneyamoreau.com"
+# Fill these in once the accounts exist. Empty = left off the site.
+linkedin_url: ""
+goatcounter: ""

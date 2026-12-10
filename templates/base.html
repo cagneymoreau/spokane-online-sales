@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title and page.title != "Home" %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   <meta name="description" content="{{ page.excerpt | default(site.description) | e }}">
+  <link rel="canonical" href="{{ site.url }}{{ url(page.url) }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:type" content="{% if product is defined %}product{% else %}website{% endif %}">
+  <meta property="og:title" content="{% if page.title and page.title != "Home" %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
+  <meta property="og:description" content="{{ page.excerpt | default(site.description) | e }}">
+  <meta property="og:url" content="{{ site.url }}{{ url(page.url) }}">
+  <meta property="og:image" content="{{ site.url }}{{ url(page.image | default('/assets/images/logo.jpg')) }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {% if page.url == "/404.html" %}<meta name="robots" content="noindex">{% endif %}
+  {% if jsonld is defined and jsonld %}<script type="application/ld+json">{{ jsonld | safe }}</script>{% endif %}
+  {% if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
   <link rel="icon" href="{{ url('/assets/images/favicon.svg') }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,6 +58,8 @@
         <p><a href="{{ url('/products/') }}">Products</a></p>
         <p><a href="{{ url('/contract/') }}">Design work</a></p>
         <p><a href="{{ url('/contact/') }}">Contact</a></p>
+        {% if site.owner_url %}<p><a href="{{ site.owner_url }}" rel="me">{{ site.owner_name }}</a></p>{% endif %}
+        {% if site.linkedin_url %}<p><a href="{{ site.linkedin_url }}" rel="me">LinkedIn</a></p>{% endif %}
       </div>
     </div>
     <p class="wrap copyright">© {{ site.year }} {{ site.legal_name }}</p>

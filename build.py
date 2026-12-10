@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import shutil
 from datetime import date
@@ -80,6 +81,66 @@ def load_products() -> list[dict]:
     return items
 
 
+def ld(data: dict) -> str:
+    """JSON-LD text that is safe inside a <script> tag."""
+    return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+
+
+def organization_ld(site: dict, absolute) -> dict:
+    same_as = [u for u in (site.get("owner_url"), site.get("linkedin_url")) if u]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": site.get("title"),
+        "legalName": site.get("legal_name"),
+        "url": absolute("/"),
+        "logo": absolute("/assets/images/logo.jpg"),
+        "description": " ".join(str(site.get("description") or "").split()),
+        "email": site.get("email"),
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Spokane",
+            "addressRegion": "WA",
+            "addressCountry": "US",
+        },
+    }
+    if site.get("owner_name"):
+        data["founder"] = {"@type": "Person", "name": site["owner_name"], "url": site.get("owner_url")}
+    if same_as:
+        data["sameAs"] = same_as
+    return data
+
+
+def product_ld(product: dict, site: dict, absolute) -> dict:
+    images = [product.get("image"), *product["gallery"]]
+    data = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": product.get("title"),
+        "description": product.get("excerpt"),
+        "category": product.get("category"),
+        "url": absolute(product["url"]),
+        "image": [absolute(i) for i in images if i],
+        "brand": {"@type": "Brand", "name": site.get("title")},
+        "manufacturer": {"@type": "Organization", "name": site.get("legal_name"), "url": absolute("/")},
+        "additionalProperty": [
+            {"@type": "PropertyValue", "name": str(k), "value": str(v)}
+            for k, v in product["specs"].items()
+        ],
+    }
+    # An offer is only stated once the product has a price and can be bought.
+    price = str(product.get("price") or "").replace("$", "").replace(",", "").strip()
+    if price and product["status"] == "available":
+        data["offers"] = {
+            "@type": "Offer",
+            "price": price,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": absolute(product["url"]),
+        }
+    return data
+
+
 def main() -> None:
     site = load_yaml(ROOT / "site.yaml")
     baseurl = os.environ.get("BASEURL", site.get("baseurl") or "")
@@ -92,6 +153,10 @@ def main() -> None:
     )
     env.globals["site"] = site
     env.globals["url"] = lambda path: url_join(baseurl, path)
+
+    site_url = str(site.get("url") or "").rstrip("/")
+    absolute = lambda path: f"{site_url}{url_join(baseurl, path)}"
+    listed: list[str] = []  # page paths for sitemap.xml
 
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -116,7 +181,14 @@ def main() -> None:
     products = load_products()
 
     pages = {
-        "index.html": ("home.html", {"products": products, "page": {"title": "Home", "url": "/"}}),
+        "index.html": (
+            "home.html",
+            {
+                "products": products,
+                "page": {"title": "Home", "url": "/"},
+                "jsonld": ld(organization_ld(site, absolute)),
+            },
+        ),
         "products/index.html": (
             "catalog.html",
             {"products": products, "page": {"title": "Products", "url": "/products/"}},
@@ -131,6 +203,8 @@ def main() -> None:
     for rel, (template_name, ctx) in pages.items():
         html = env.get_template(template_name).render(**ctx)
         write(OUT / rel, html)
+        if rel != "404.html":
+            listed.append(ctx["page"]["url"])
 
     for md_path in sorted(PAGES.glob("*.md")):
         meta, body = split_frontmatter(md_path.read_text(encoding="utf-8"))
@@ -143,13 +217,32 @@ def main() -> None:
         }
         html = env.get_template("page.html").render(page=page)
         write(OUT / slug / "index.html", html)
+        listed.append(page["url"])
 
     for product in products:
         html = env.get_template("product.html").render(
             page={**product, "title": product.get("title")},
             product=product,
+            jsonld=ld(product_ld(product, site, absolute)),
         )
         write(OUT / "products" / product["slug"] / "index.html", html)
+        listed.append(product["url"])
+
+    # The unit file viewer is a public tool; the guest gate opener (/open/) is reached by invite only.
+    if VIEWER.exists():
+        listed.append("/viewer/")
+
+    today = date.today().isoformat()
+    entries = "".join(
+        f"  <url><loc>{absolute(path)}</loc><lastmod>{today}</lastmod></url>\n" for path in listed
+    )
+    write(
+        OUT / "sitemap.xml",
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{entries}</urlset>\n",
+    )
+    write(OUT / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {absolute('/sitemap.xml')}\n")
 
     print(f"Built {OUT} ({len(products)} products)")
 
