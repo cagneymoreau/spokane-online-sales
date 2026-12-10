@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image">
   {% if page.url == "/404.html" %}<meta name="robots" content="noindex">{% endif %}
   {% if jsonld is defined and jsonld %}<script type="application/ld+json">{{ jsonld | safe }}</script>{% endif %}
-  {% if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
+  {% if site.cloudflare_analytics %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflare_analytics }}"}'></script>{% endif %}
   <link rel="icon" href="{{ url('/assets/images/favicon.svg') }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

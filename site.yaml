@@ -15,6 +15,7 @@ formspree_id: ""
 # The person behind the company. Shown in the footer and in the search data.
 owner_name: Cagney Moreau
 owner_url: "https://cagneyamoreau.com"
-# Fill these in once the accounts exist. Empty = left off the site.
+# Fill in once the LinkedIn company page exists. Empty = left off the site.
 linkedin_url: ""
-goatcounter: ""
+# Cloudflare Web Analytics site token (visitor counts, no cookies). Empty = no counting.
+cloudflare_analytics: "74811375f7534c5194a168e868c35fad"
