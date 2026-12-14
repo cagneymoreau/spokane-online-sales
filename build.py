@@ -220,17 +220,13 @@ def main() -> None:
             "catalog.html",
             {"products": products, "page": {"title": "Products", "url": "/products/"}},
         ),
-        "contact/index.html": (
-            "contact.html",
-            {"page": {"title": "Contact", "url": "/contact/"}},
-        ),
         "404.html": ("404.html", {"page": {"title": "Page not found", "url": "/404.html"}}),
     }
 
     for rel, (template_name, ctx) in pages.items():
         html = env.get_template(template_name).render(**ctx)
         write(OUT / rel, html)
-        if rel not in ("404.html", "contact/index.html"):
+        if rel != "404.html":
             listed.append(ctx["page"]["url"])
 
     for md_path in sorted(PAGES.glob("*.md")):
