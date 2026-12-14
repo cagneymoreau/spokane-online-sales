@@ -22,7 +22,7 @@ options:
   - name: Dual loop
     price: "$199"
     stripe_url: ""
-shipping: ""
+shipping: "Plus sales tax. Shipping included."
 featured: false
 specs:
   Power: "12–24 V AC or DC, either way round"
@@ -33,7 +33,7 @@ specs:
   Case: "Printed PETG, 102 × 65 × 35 mm. Protected mounting: indoors or in an enclosure"
   Temperature: "−20 to +70 °C"
   Current: "150 mA peak. 10 mA in low-power mode"
-  Price: "$149 single loop. $199 dual loop"
+  Price: "$149 single loop. $199 dual loop. Plus sales tax. Shipping included"
 files:
   - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-loop/access-wizard-loop-install-spec.pdf

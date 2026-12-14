@@ -14,7 +14,7 @@ gallery:
   - /assets/images/products/access-wizard/family_every_option.webp
   - /assets/images/products/access-wizard/family_easy_and_expert.webp
 stripe_url: ""
-shipping: ""
+shipping: "Plus sales tax. Shipping included."
 featured: false
 specs:
   Power: "12–24 V AC or DC, either way round"
@@ -25,7 +25,7 @@ specs:
   Case: "ABS outdoor box, 160 × 110 × 90 mm, gasketed lid. Beside the drive or at the gate"
   Temperature: "−20 to +70 °C"
   Current: "150 mA normal. 10 mA in low-power mode"
-  Price: "$249"
+  Price: "$249 plus sales tax. Shipping included"
 files:
   - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-radar/access-wizard-radar-install-spec.pdf

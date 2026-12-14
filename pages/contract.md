@@ -33,5 +33,8 @@ The goal should be affordable and fast design iterations that allow you to quick
 - What the device does in brief, or its category
 - What service you are requesting
 
+## About
 
-<p><a class="btn" href="{{ url('/contact/') }}">Start a project inquiry</a></p>
+Spokane Online Sales LLC is based in Spokane, Washington. Learn more about the designer at <a href="{{ site.owner_url }}">cagneyamoreau.com</a>.
+
+We don't list a phone number. Email <a href="mailto:{{ site.email }}">{{ site.email }}</a> and we'll reply by email.

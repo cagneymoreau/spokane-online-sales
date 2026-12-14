@@ -230,7 +230,7 @@ def main() -> None:
     for rel, (template_name, ctx) in pages.items():
         html = env.get_template(template_name).render(**ctx)
         write(OUT / rel, html)
-        if rel != "404.html":
+        if rel not in ("404.html", "contact/index.html"):
             listed.append(ctx["page"]["url"])
 
     for md_path in sorted(PAGES.glob("*.md")):

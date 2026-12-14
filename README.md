@@ -10,7 +10,7 @@ Images and manuals are files in this folder. GitHub Pages will serve them. Do no
 - **Products** — catalog
 - **Each product** — photos, description, specs, manuals, Stripe buy button
 - **Contract work** — hire for electronics design (invoiced after a quote)
-- **Contact** — email, optional form
+- **More Support** — implementation support, services, About, and the email address (the old /contact/ URL forwards here)
 
 ## Cost
 

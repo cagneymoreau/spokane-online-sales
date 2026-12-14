@@ -36,7 +36,6 @@
         <a href="{{ url('/') }}" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a>
         <a href="{{ url('/products/') }}" {% if page.url.startswith("/products") %}aria-current="page"{% endif %}>Products</a>
         <a href="{{ url('/contract/') }}" {% if page.url == "/contract/" %}aria-current="page"{% endif %}>More Support</a>
-        <a href="{{ url('/contact/') }}" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a>
       </nav>
     </div>
   </header>
@@ -57,10 +56,8 @@
       <div>
         <p><a href="{{ url('/products/') }}">Products</a></p>
         <p><a href="{{ url('/contract/') }}">More Support</a></p>
-        <p><a href="{{ url('/contact/') }}">Contact</a></p>
         <p><a href="{{ url('/assets/files/access-wizard/access-wizard-warranty-returns.pdf') }}">Warranty and returns</a></p>
         <p><a href="{{ url('/privacy/') }}">Privacy</a></p>
-        {% if site.owner_url %}<p><a href="{{ site.owner_url }}" rel="me">{{ site.owner_name }}</a></p>{% endif %}
         {% if site.linkedin_url %}<p><a href="{{ site.linkedin_url }}" rel="me">LinkedIn</a></p>{% endif %}
       </div>
     </div>

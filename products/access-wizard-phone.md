@@ -14,7 +14,7 @@ gallery:
   - /assets/images/products/access-wizard/family_every_option.webp
   - /assets/images/products/access-wizard/family_easy_and_expert.webp
 stripe_url: ""
-shipping: ""
+shipping: "Plus sales tax. Shipping included."
 featured: true
 specs:
   Power: "12–24 V AC or DC, either way round"
@@ -24,7 +24,7 @@ specs:
   Terminal: "5 screw terminals, 5.08 mm, 26–14 AWG"
   Case: "Printed PETG, 90 × 36 × 35 mm. Protected mounting: indoors or in an enclosure"
   Temperature: "−20 to +70 °C"
-  Price: "$99"
+  Price: "$99 plus sales tax. Shipping included"
 files:
   - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-phone/access-wizard-phone-install-spec.pdf
