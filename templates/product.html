@@ -38,6 +38,7 @@
       {% endif %}
       <h1>{{ product.title }}</h1>
       {% if product.excerpt %}<p class="lede">{{ product.excerpt }}</p>{% endif %}
+      {% if product.price and not (status == "available" and (product.stripe_url or product.payment_url or product.shopify_url)) %}<p class="price">{{ product.price }}</p>{% endif %}
 
       {% set pay_url = product.stripe_url or product.payment_url or product.shopify_url %}
       {% if status == "available" and pay_url %}

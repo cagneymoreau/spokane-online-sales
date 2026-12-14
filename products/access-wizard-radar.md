@@ -2,7 +2,8 @@
 title: Access Wizard Radar
 category: Vehicle and pedestrian access and detection
 excerpt: "Phone access, plus a radar that sees a vehicle at the gate, moving or stopped. No pavement cut. Your phone is still the key. No cloud account."
-price: ""
+order: 3
+price: "$249"
 status: coming_soon
 image: /assets/images/products/access-wizard-radar/radar_with_phone.webp
 gallery:
@@ -23,8 +24,8 @@ specs:
   Connection: "Power and relay, through a cable gland"
   Case: "ABS outdoor box, 160 × 110 × 90 mm, gasketed lid. Beside the drive or at the gate"
   Temperature: "−20 to +70 °C"
-  Current: "Coming soon"
-  Price: "Coming soon"
+  Current: "150 mA normal. 10 mA in low-power mode"
+  Price: "$249"
 files:
   - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-radar/access-wizard-radar-install-spec.pdf

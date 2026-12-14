@@ -2,7 +2,8 @@
 title: Access Wizard Loop
 category: Vehicle and pedestrian access and detection
 excerpt: "Phone access, plus a buried loop that knows when a vehicle is there. Your phone is still the key. No cloud account."
-price: ""
+order: 2
+price: "$149 single loop · $199 dual loop"
 status: coming_soon
 image: /assets/images/products/access-wizard-loop/loop_with_phone.webp
 gallery:
@@ -23,8 +24,8 @@ specs:
   Terminal: "9 screw terminals, 5.08 mm, 26–14 AWG"
   Case: "Printed PETG, 99 × 63 × 34 mm. Protected mounting: indoors or in an enclosure"
   Temperature: "−20 to +70 °C"
-  Current: "Coming soon"
-  Price: "Coming soon"
+  Current: "150 mA peak. 10 mA in low-power mode"
+  Price: "$149 single loop. $199 dual loop"
 files:
   - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-loop/access-wizard-loop-install-spec.pdf

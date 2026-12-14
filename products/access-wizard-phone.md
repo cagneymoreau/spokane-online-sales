@@ -2,7 +2,8 @@
 title: Access Wizard Phone
 category: Vehicle and pedestrian access and detection
 excerpt: "Connect it to a gate or an electric strike door. Allows custom access with Wi-Fi, Bluetooth, or other network access tools you bring. No cloud account."
-price: ""
+order: 1
+price: "$99"
 status: coming_soon
 image: /assets/images/products/access-wizard-phone/phone_with_phone.webp
 gallery:
@@ -23,6 +24,7 @@ specs:
   Terminal: "5 screw terminals, 5.08 mm, 26–14 AWG"
   Case: "Printed PETG. Protected mounting: indoors or in an enclosure"
   Temperature: "−20 to +70 °C"
+  Price: "$99"
 files:
   - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-phone/access-wizard-phone-install-spec.pdf

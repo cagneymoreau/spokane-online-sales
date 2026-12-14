@@ -77,7 +77,8 @@ def load_products() -> list[dict]:
             "status": meta.get("status") or "available",
         }
         items.append(product)
-    items.sort(key=lambda p: p.get("title") or p["slug"])
+    # Front-matter `order` sets the card order (lowest first), then the title.
+    items.sort(key=lambda p: (p.get("order", 999), p.get("title") or p["slug"]))
     return items
 
 
@@ -94,7 +95,7 @@ def organization_ld(site: dict, absolute) -> dict:
         "name": site.get("title"),
         "legalName": site.get("legal_name"),
         "url": absolute("/"),
-        "logo": absolute("/assets/images/logo.jpg"),
+        "logo": absolute("/assets/images/logo-square.png"),
         "description": " ".join(str(site.get("description") or "").split()),
         "email": site.get("email"),
         "address": {

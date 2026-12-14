@@ -27,7 +27,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ url('/') }}">
-        <img src="{{ url('/assets/images/logo.jpg') }}" width="40" height="40" alt="">
+        <img src="{{ url('/assets/images/logo.svg') }}" width="40" height="40" alt="">
         <span>
           <strong>{{ site.title }}</strong>
         </span>
@@ -35,7 +35,7 @@
       <nav aria-label="Primary">
         <a href="{{ url('/') }}" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a>
         <a href="{{ url('/products/') }}" {% if page.url.startswith("/products") %}aria-current="page"{% endif %}>Products</a>
-        <a href="{{ url('/contract/') }}" {% if page.url == "/contract/" %}aria-current="page"{% endif %}>Design work</a>
+        <a href="{{ url('/contract/') }}" {% if page.url == "/contract/" %}aria-current="page"{% endif %}>More Support</a>
         <a href="{{ url('/contact/') }}" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact</a>
       </nav>
     </div>
@@ -56,7 +56,7 @@
       </div>
       <div>
         <p><a href="{{ url('/products/') }}">Products</a></p>
-        <p><a href="{{ url('/contract/') }}">Design work</a></p>
+        <p><a href="{{ url('/contract/') }}">More Support</a></p>
         <p><a href="{{ url('/contact/') }}">Contact</a></p>
         {% if site.owner_url %}<p><a href="{{ site.owner_url }}" rel="me">{{ site.owner_name }}</a></p>{% endif %}
         {% if site.linkedin_url %}<p><a href="{{ site.linkedin_url }}" rel="me">LinkedIn</a></p>{% endif %}
