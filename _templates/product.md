@@ -12,7 +12,13 @@ image: /assets/images/products/your-slug.jpg
 gallery:
   - /assets/images/products/your-slug-2.jpg
 # Stripe Payment Link (Dashboard → Payment links). Paste the https://buy.stripe.com/... URL.
+# A coming_soon product goes on sale by itself once a link is here.
 stripe_url: ""
+# Sold in versions? Use one link per option instead:
+# options:
+#   - name: Single loop
+#     price: "$149"
+#     stripe_url: ""
 # Shown under the buy button, e.g. Free shipping
 shipping: ""
 featured: false

@@ -22,7 +22,7 @@ specs:
   Relay: "Dry SPDT, 1 A at 24 V AC or DC, fused. For a controller input, or resistive or inductive loads. No capacitive loads"
   Radio: "Wi-Fi 2.4 GHz and Bluetooth Low Energy"
   Terminal: "5 screw terminals, 5.08 mm, 26–14 AWG"
-  Case: "Printed PETG. Protected mounting: indoors or in an enclosure"
+  Case: "Printed PETG, 90 × 36 × 35 mm. Protected mounting: indoors or in an enclosure"
   Temperature: "−20 to +70 °C"
   Price: "$99"
 files:
@@ -47,7 +47,7 @@ files:
 
 ## Designed for VPN use.
 
-Best used through your own VPN: access is secure, remote and reachable from the command line. Plain text and JSON over web requests, for scripts, and readable by AI tools.
+Best used through a VPN you set up and maintain: remote, and reachable from the command line. Plain text and JSON over web requests, for scripts, and readable by AI tools.
 
 ## AI as your assistant.
 
@@ -59,9 +59,11 @@ AI viewable: an AI tool can review the settings and manuals and suggest. You set
 - **Phone is the key.** Wi-Fi or Bluetooth. No app to install.
 - **Guest invites.** Send a Bluetooth invite. They tap Open. It expires, or you cancel it.
 - **Schedule.** Set open and closed hours.
-- **Gate controllers and electric strikes.** Highly compatible with both.
-- **Low power mode.** Made for solar setups. Uses 3 watt-hours per day of your solar budget.
+- **Gate operators and electric strikes.** Works with those that take a push-button or key-switch input.
+- **Low power mode.** Made for solar setups. About 3 watt-hours per day at 12 V in low-power Bluetooth mode.
 - **Remote reporting.** Send the history to your own web address.
 - **A record.** See who opened it and when.
 - **Home Wi-Fi.** Join your home network if you like.
 - **AI viewable.** Plain-text settings an AI tool can review and explain. You upload changes over Wi-Fi. Fits in-house IT systems too.
+
+**Not a safety device.** Read Safety first before you install.

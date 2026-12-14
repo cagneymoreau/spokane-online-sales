@@ -11,7 +11,7 @@ Do you have ideas? Do you have custom use cases? Please feel free to send an ema
 
 ## AI Support Available
 
-Speed up your team with an AI workflow: products that are faster to develop, have better features, and are safer and more reliable for users.
+Speed up your team with an AI workflow aimed at products that are faster to develop, have better features, and are safer and more reliable.
 
 
 ## Design Services Available

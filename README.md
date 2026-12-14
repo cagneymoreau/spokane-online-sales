@@ -77,7 +77,7 @@ Then:
 2. Set `image:` and optional `gallery:` in the markdown file.
 3. Drop PDFs in `assets/files/tank-sensor/` and list them under `files:`.
 4. Write the sales copy in the markdown body.
-5. In Stripe: [Payment links](https://dashboard.stripe.com/payment-links) → create a link for that SKU (collect shipping address). Paste it into `stripe_url:`, set `status: available`.
+5. In Stripe: [Payment links](https://dashboard.stripe.com/payment-links) → create a link for that SKU (collect shipping address). Paste it into `stripe_url:` (or into each `options:` entry's `stripe_url:` for a product sold in versions). A `coming_soon` product with a link goes on sale by itself.
 6. Run `python build.py` to preview, then push.
 
 `status` can be `available`, `coming_soon`, or `sold_out`.

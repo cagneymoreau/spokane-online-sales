@@ -48,7 +48,7 @@ files:
 
 ## Designed for VPN use.
 
-Best used through your own VPN: access is secure, remote and reachable from the command line. Plain text and JSON over web requests, for scripts, and readable by AI tools.
+Best used through a VPN you set up and maintain: remote, and reachable from the command line. Plain text and JSON over web requests, for scripts, and readable by AI tools.
 
 ## AI as your assistant.
 
@@ -57,7 +57,7 @@ AI viewable: an AI tool can review the settings and manuals and suggest. You set
 ## What you get
 
 - **No subscription.**
-- **Knows when a vehicle is there,** moving or stopped. Nothing to bury.
+- **Signals when a vehicle is there,** moving or stopped. Nothing to bury. Not a safety sensor.
 - **Two ways to mount.** Beside the drive looking across, or at the gate looking along the drive.
 - **Opens for a vehicle coming in.** At the gate it counts in, out and total.
 - **You set the zone,** from 3 ft to 31 ft. Nothing outside it opens the gate.

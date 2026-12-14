@@ -75,7 +75,14 @@ def load_products() -> list[dict]:
             "files": meta.get("files") or [],
             "specs": meta.get("specs") or {},
             "status": meta.get("status") or "available",
+            # Buy options, each with its own Stripe link (for example single loop and dual loop).
+            "options": meta.get("options") or [],
         }
+        # Pasting a Stripe link is all it takes: a coming-soon product with a link goes on sale.
+        has_link = product.get("stripe_url") or product.get("payment_url") or product.get("shopify_url") \
+            or any(o.get("stripe_url") for o in product["options"])
+        if has_link and product["status"] == "coming_soon":
+            product["status"] = "available"
         items.append(product)
     # Front-matter `order` sets the card order (lowest first), then the title.
     items.sort(key=lambda p: (p.get("order", 999), p.get("title") or p["slug"]))
@@ -130,8 +137,23 @@ def product_ld(product: dict, site: dict, absolute) -> dict:
         ],
     }
     # An offer is only stated once the product has a price and can be bought.
-    price = str(product.get("price") or "").replace("$", "").replace(",", "").strip()
-    if price and product["status"] == "available":
+    money = lambda s: str(s or "").replace("$", "").replace(",", "").strip()
+    sold = [o for o in product["options"] if o.get("stripe_url") and money(o.get("price"))]
+    if sold and product["status"] == "available":
+        data["offers"] = [
+            {
+                "@type": "Offer",
+                "name": o.get("name"),
+                "price": money(o["price"]),
+                "priceCurrency": "USD",
+                "availability": "https://schema.org/InStock",
+                "url": absolute(product["url"]),
+            }
+            for o in sold
+        ]
+        return data
+    price = money(product.get("price"))
+    if price and not product["options"] and product["status"] == "available":
         data["offers"] = {
             "@type": "Offer",
             "price": price,

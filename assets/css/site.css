@@ -470,3 +470,9 @@ code {
 
 .category + .category { margin-top: 2.4rem; }
 .category-title { font-size: 1.35rem; margin: 0 0 1rem; }
+
+.buy-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
