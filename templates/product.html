@@ -34,16 +34,16 @@
     <div class="product-buy">
       {% set status = product.status %}
       {% set pay_url_any = product.stripe_url or product.payment_url or product.shopify_url %}
-      {% if status == "coming_soon" or status == "sold_out" %}
-        <p class="eyebrow">{{ status.replace("_", " ") }}</p>
+      {% if product.status_label %}
+        <p class="eyebrow">{{ product.status_label }}</p>
       {% endif %}
       <h1>{{ product.title }}</h1>
       {% if product.excerpt %}<p class="lede">{{ product.excerpt }}</p>{% endif %}
-      {% if product.price and not (status == "available" and (pay_url_any or (product.options | selectattr("stripe_url") | list))) %}<p class="price">{{ product.price }}</p>{% if product.shipping %}<p class="shipping">{{ product.shipping }}</p>{% endif %}{% endif %}
+      {% if product.price and not (product.on_sale and (pay_url_any or (product.options | selectattr("stripe_url") | list))) %}<p class="price">{{ product.price }}</p>{% if product.shipping %}<p class="shipping">{{ product.shipping }}</p>{% endif %}{% endif %}
 
       {% set pay_url = product.stripe_url or product.payment_url or product.shopify_url %}
       {% set buy_options = product.options | selectattr("stripe_url") | list %}
-      {% if status == "available" and buy_options %}
+      {% if product.on_sale and buy_options %}
         <p class="buy-options">
           {% for o in buy_options %}
             <a class="btn btn-buy" href="{{ o.stripe_url }}">Buy {{ o.name | lower }} · {{ o.price }}</a>
@@ -51,12 +51,16 @@
         </p>
         {% if product.shipping %}<p class="shipping">{{ product.shipping }}</p>{% endif %}
         <p class="hint">Checkout is hosted by Stripe. You pay there. Orders ship from Spokane.</p>
-      {% elif status == "available" and pay_url %}
+      {% elif product.on_sale and pay_url %}
         <p>
           <a class="btn btn-buy" href="{{ pay_url }}">{% if product.price %}Buy now · {{ product.price }}{% else %}Buy now{% endif %}</a>
         </p>
         {% if product.shipping %}<p class="shipping">{{ product.shipping }}</p>{% endif %}
         <p class="hint">Checkout is hosted by Stripe. You pay there. Orders ship from Spokane.</p>
+      {% elif status == "limited" %}
+        <p class="notice">Available in limited quantity. <a href="mailto:{{ site.email }}">Email us</a> to order.</p>
+      {% elif status == "future" %}
+        <p class="notice">This is a future project. It is not for sale and has no ship date.</p>
       {% elif status == "coming_soon" %}
         <p class="notice">This product is not for sale yet. Check back, or <a href="mailto:{{ site.email }}">email us</a> to be notified.</p>
       {% elif status == "sold_out" %}

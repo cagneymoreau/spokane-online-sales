@@ -28,6 +28,15 @@ def load_yaml(path: Path):
         return yaml.safe_load(f)
 
 
+# Wording shown above the title for each status. "available" shows nothing.
+STATUS_LABELS = {
+    "limited": "Available limited quantity",
+    "coming_soon": "Coming soon",
+    "sold_out": "Sold out",
+    "future": "Future project",
+}
+
+
 def split_frontmatter(text: str) -> tuple[dict, str]:
     if not text.startswith("---"):
         return {}, text
@@ -83,6 +92,8 @@ def load_products() -> list[dict]:
             or any(o.get("stripe_url") for o in product["options"])
         if has_link and product["status"] == "coming_soon":
             product["status"] = "available"
+        product["status_label"] = STATUS_LABELS.get(product["status"], "")
+        product["on_sale"] = product["status"] in ("available", "limited")
         items.append(product)
     # Front-matter `order` sets the card order (lowest first), then the title.
     items.sort(key=lambda p: (p.get("order", 999), p.get("title") or p["slug"]))
@@ -139,7 +150,7 @@ def product_ld(product: dict, site: dict, absolute) -> dict:
     # An offer is only stated once the product has a price and can be bought.
     money = lambda s: str(s or "").replace("$", "").replace(",", "").strip()
     sold = [o for o in product["options"] if o.get("stripe_url") and money(o.get("price"))]
-    if sold and product["status"] == "available":
+    if sold and product["on_sale"]:
         data["offers"] = [
             {
                 "@type": "Offer",

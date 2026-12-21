@@ -4,7 +4,7 @@ category: Vehicle and pedestrian access and detection
 excerpt: "Phone access, plus a radar that sees a vehicle at the gate, moving or stopped. No pavement cut. Your phone is still the key. No cloud account."
 order: 3
 price: "$299"
-status: coming_soon
+status: limited
 image: /assets/images/products/access-wizard-radar/radar_with_phone.webp
 gallery:
   - /assets/images/products/access-wizard-radar/radar_alone.webp

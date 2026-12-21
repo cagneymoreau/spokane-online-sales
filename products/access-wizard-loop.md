@@ -4,7 +4,7 @@ category: Vehicle and pedestrian access and detection
 excerpt: "Phone access, plus a buried loop that signals when a vehicle is on it. Your phone is still the key. No cloud account."
 order: 2
 price: "$179 single loop · $229 dual loop"
-status: coming_soon
+status: limited
 image: /assets/images/products/access-wizard-loop/loop_with_phone.webp
 gallery:
   - /assets/images/products/access-wizard-loop/loop_alone.webp
