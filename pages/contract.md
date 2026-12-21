@@ -2,6 +2,13 @@
 title: More Support
 ---
 
+## Dealer and Industry Support
+
+Dealers, installers, distributors and vendors: please email directly for dealer pricing, bulk orders and volume discounts. We are also open to private label, partnerships and other ways of working together.
+
+<p><a class="btn" href="mailto:{{ site.email }}">Email {{ site.email }}</a></p>
+
+
 ## Implementation Support
 
 Do you have ideas? Do you have custom use cases? Please feel free to send an email and let's begin a conversation.
