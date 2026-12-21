@@ -3,7 +3,7 @@ title: Access Wizard Loop
 category: Vehicle and pedestrian access and detection
 excerpt: "Phone access, plus a buried loop that signals when a vehicle is on it. Your phone is still the key. No cloud account."
 order: 2
-price: "$149 single loop · $199 dual loop"
+price: "$179 single loop · $229 dual loop"
 status: coming_soon
 image: /assets/images/products/access-wizard-loop/loop_with_phone.webp
 gallery:
@@ -17,10 +17,10 @@ stripe_url: ""
 # One Stripe Payment Link per option. Paste each https://buy.stripe.com/... link.
 options:
   - name: Single loop
-    price: "$149"
+    price: "$179"
     stripe_url: ""
   - name: Dual loop
-    price: "$199"
+    price: "$229"
     stripe_url: ""
 shipping: "Plus sales tax. Shipping included."
 featured: false
@@ -33,7 +33,7 @@ specs:
   Case: "Printed PETG, 102 × 65 × 35 mm. Protected mounting: indoors or in an enclosure"
   Temperature: "−20 to +70 °C"
   Current: "150 mA peak. 10 mA in low-power mode"
-  Price: "$149 single loop. $199 dual loop. Plus sales tax. Shipping included"
+  Price: "$179 single loop. $229 dual loop. Plus sales tax. Shipping included"
 files:
   - name: Install spec (one page, ships in the box)
     path: /assets/files/access-wizard-loop/access-wizard-loop-install-spec.pdf
