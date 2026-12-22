@@ -4,7 +4,7 @@ title: Product name
 category: ""
 excerpt: One or two sentences for the catalog card.
 price: "$0.00"
-# available | limited | coming_soon | sold_out | future
+# available | amazon | limited | coming_soon | sold_out | future
 status: coming_soon
 # Path under the site root. Put photos in assets/images/products/
 image: /assets/images/products/your-slug.jpg

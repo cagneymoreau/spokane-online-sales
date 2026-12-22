@@ -30,6 +30,7 @@ def load_yaml(path: Path):
 
 # Wording shown above the title for each status. "available" shows nothing.
 STATUS_LABELS = {
+    "amazon": "Available on Amazon",
     "limited": "Available limited quantity",
     "coming_soon": "Coming soon",
     "sold_out": "Sold out",
@@ -93,7 +94,7 @@ def load_products() -> list[dict]:
         if has_link and product["status"] == "coming_soon":
             product["status"] = "available"
         product["status_label"] = STATUS_LABELS.get(product["status"], "")
-        product["on_sale"] = product["status"] in ("available", "limited")
+        product["on_sale"] = product["status"] in ("available", "amazon", "limited")
         items.append(product)
     # Front-matter `order` sets the card order (lowest first), then the title.
     items.sort(key=lambda p: (p.get("order", 999), p.get("title") or p["slug"]))

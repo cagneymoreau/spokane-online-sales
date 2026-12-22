@@ -57,6 +57,8 @@
         </p>
         {% if product.shipping %}<p class="shipping">{{ product.shipping }}</p>{% endif %}
         <p class="hint">Checkout is hosted by Stripe. You pay there. Orders ship from Spokane.</p>
+      {% elif status == "amazon" %}
+        <p class="notice">Available on {% if product.amazon_url %}<a href="{{ product.amazon_url }}">Amazon</a>{% else %}Amazon{% endif %}, or <a href="mailto:{{ site.email }}">email us</a> to order.</p>
       {% elif status == "limited" %}
         <p class="notice">Available in limited quantity. <a href="mailto:{{ site.email }}">Email us</a> to order.</p>
       {% elif status == "future" %}

@@ -4,7 +4,8 @@ category: Vehicle and pedestrian access and detection
 excerpt: "Connect it to a gate or an electric strike door. Allows custom access with Wi-Fi, Bluetooth, or other network access tools you bring. No cloud account."
 order: 1
 price: "$99"
-status: limited
+status: amazon
+amazon_url: ""
 image: /assets/images/products/access-wizard-phone/phone_with_phone.webp
 gallery:
   - /assets/images/products/access-wizard-phone/phone_alone.webp

@@ -80,7 +80,7 @@ Then:
 5. In Stripe: [Payment links](https://dashboard.stripe.com/payment-links) → create a link for that SKU (collect shipping address). Paste it into `stripe_url:` (or into each `options:` entry's `stripe_url:` for a product sold in versions). A `coming_soon` product with a link goes on sale by itself.
 6. Run `python build.py` to preview, then push.
 
-`status` can be `available`, `limited` (available, limited quantity), `coming_soon`, `sold_out`, or `future` (a future project, not for sale).
+`status` can be `available`, `amazon` (available on Amazon; put the listing link in `amazon_url:`), `limited` (available, limited quantity), `coming_soon`, `sold_out`, or `future` (a future project, not for sale).
 
 ## Slideshow and Try it
 
