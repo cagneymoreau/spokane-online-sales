@@ -5,6 +5,7 @@
     <h1>Try Access Wizard</h1>
     <p class="lede">Send traffic past the sensor and watch the gate, beside the real product screens. Best on a computer.</p>
   </header>
+  <div class="try-page">
   <form class="form" method="post" action="{{ site.try_it.signup_url }}">
     <label>Your email
       <input type="email" name="email" required maxlength="200" autocomplete="email">
@@ -16,6 +17,8 @@
     <button class="btn btn-try" type="submit">Email me the link</button>
     <p class="hint">We keep your email address, the time, your IP address and this agreement. See <a href="{{ url('/privacy/') }}">Privacy</a>.</p>
   </form>
+  <img class="try-wizard" src="{{ url('/assets/images/try-wizard.webp') }}" width="1080" height="1080" alt="A wizard in a pointed hat rides an electric bicycle through an opening gate at night. Maybe it's magic.">
+  </div>
 </article>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 {% endblock %}
