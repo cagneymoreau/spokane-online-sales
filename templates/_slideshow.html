@@ -1,4 +1,26 @@
-{# Slideshow and Try it button, shown above the product cards on the home page and the products page. #}
+{# Try it bar, then the slideshow. Shown above the products heading on the home page and the products page. #}
+{% if site.try_it_on %}
+<a class="try-it" href="{{ url('/try/') }}">
+  <span class="try-words">
+    <strong>Try virtually before buying.</strong>
+    <span>Test the actual sensor in your browser right now with simulated vehicles.</span>
+  </span>
+  <svg class="try-scene" viewBox="0 0 260 96" aria-hidden="true">
+    <rect y="74" width="260" height="22" fill="#3a463e"/>
+    <path d="M0 85H260" stroke="#e9e2d2" stroke-width="2" stroke-dasharray="12 10"/>
+    <rect class="try-zone" x="92" y="72" width="66" height="5" rx="2.5"/>
+    <g class="try-arm"><rect x="106" y="42" width="74" height="6" rx="3" fill="#fff"/><path d="M112 45H176" stroke="#e5482d" stroke-width="6" stroke-dasharray="10 10"/></g>
+    <rect x="174" y="36" width="12" height="40" rx="3" fill="#f4efe6"/>
+    <g class="try-car">
+      <path d="M4 66V54q0-5 6-6l9-1 9-12q2-3 6-3h16q4 0 7 4l8 11 6 1q5 1 5 7v11z" fill="#ff5a3c"/>
+      <path d="M26 47l7-9q1-2 4-2h5v11zM46 36h5q2 0 4 2l6 9H46z" fill="#cfe8f5"/>
+      <circle cx="21" cy="67" r="8" fill="#14191a"/><circle cx="21" cy="67" r="3.2" fill="#d7d2c6"/>
+      <circle cx="59" cy="67" r="8" fill="#14191a"/><circle cx="59" cy="67" r="3.2" fill="#d7d2c6"/>
+    </g>
+  </svg>
+  <span class="try-now">Try now</span>
+</a>
+{% endif %}
 {% if site.slides %}
 <section class="slideshow" aria-roledescription="carousel" aria-label="What Access Wizard does">
   <div class="slides" tabindex="0">
@@ -14,13 +36,4 @@
   </div>
 </section>
 <script src="{{ url('/assets/js/slideshow.js') }}" defer></script>
-{% endif %}
-{% if site.try_it_on %}
-<div class="try-it">
-  <div>
-    <h2>Drive a car up to the gate.</h2>
-    <p>Send traffic past the sensor and use the real Access Wizard screens, in your browser. Free.</p>
-  </div>
-  <a class="btn btn-try" href="{{ url('/try/') }}">Try it</a>
-</div>
 {% endif %}

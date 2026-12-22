@@ -110,16 +110,16 @@ a:hover { color: var(--copper); }
 .hero {
   background: var(--forest);
   color: #f4efe6;
-  padding: 4.2rem 0 3.6rem;
+  padding: 0.8rem 0;
 }
 
 .hero h1 {
   font-family: var(--serif);
-  font-size: clamp(2.1rem, 4vw, 3.4rem);
+  font-size: clamp(1.05rem, 4.6vw, 1.5rem);
   font-weight: 600;
-  line-height: 1.12;
-  margin: 0.3rem 0 0.8rem;
-  max-width: 22ch;
+  line-height: 1.2;
+  margin: 0;
+  white-space: nowrap;
 }
 
 .hero p {
@@ -532,17 +532,51 @@ code {
 .try-it {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1.2rem;
-  flex-wrap: wrap;
-  margin-bottom: 2.4rem;
-  padding: 1.4rem 1.6rem;
+  gap: 1.4rem;
+  margin-bottom: 1.6rem;
+  padding: 1.2rem 1.6rem;
   border-radius: var(--radius);
   background: var(--forest);
   color: #f4efe6;
+  text-decoration: none;
 }
-.try-it h2 { margin: 0 0 0.3rem; font-size: 1.6rem; }
-.try-it p { margin: 0; color: #d7d2c6; }
+.try-it:hover { color: #f4efe6; }
+.try-words { flex: 1 1 0; }
+.try-words strong { display: block; margin-bottom: 0.3rem; font-family: var(--serif); font-size: 1.6rem; line-height: 1.2; }
+.try-words span { color: #d7d2c6; }
+.try-scene { flex: 0 0 260px; width: 260px; border-radius: 10px; }
+.try-now {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.1rem 2.4rem;
+  border-radius: 999px;
+  background: linear-gradient(#ffd34d, #ff9f1c);
+  box-shadow: 0 6px 0 #b8620a, inset 0 2px 0 #fff0b8;
+  color: #1c1f1a;
+  font-size: 1.6rem;
+  font-weight: 700;
+  white-space: nowrap;
+  animation: try-pulse 2s ease-in-out infinite;
+}
+.try-it:hover .try-now { background: linear-gradient(#ffe07a, #ffb03a); }
+.try-it:active .try-now { animation: none; transform: translateY(5px); box-shadow: 0 1px 0 #b8620a; }
+.try-zone { fill: #ffd34d; opacity: 0.35; animation: try-zone 6s linear infinite; }
+.try-arm { transform-origin: 180px 45px; animation: try-arm 6s ease-in-out infinite; }
+.try-car { transform: translateX(10px); animation: try-car 6s ease-in-out infinite; }
+@keyframes try-pulse { 50% { transform: scale(1.06); } }
+@keyframes try-car { 0% { transform: translateX(-90px); } 30%, 45% { transform: translateX(22px); } 80%, 100% { transform: translateX(270px); } }
+@keyframes try-arm { 0%, 32% { transform: rotate(0); } 45%, 80% { transform: rotate(78deg); } 92%, 100% { transform: rotate(0); } }
+@keyframes try-zone { 0%, 24% { opacity: 0.35; } 28%, 66% { opacity: 1; } 72%, 100% { opacity: 0.35; } }
+@media (max-width: 860px) {
+  .try-it { flex-direction: column; align-items: stretch; gap: 1rem; }
+  .try-words { flex: none; }
+  .try-scene { flex: none; width: 100%; max-width: 340px; align-self: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .try-now, .try-zone, .try-arm, .try-car { animation: none; }
+}
 .btn-try { font-size: 1.2rem; padding: 0.8rem 1.8rem; }
 
 .agree { display: flex; gap: 0.7rem; align-items: flex-start; font-weight: 400; }

@@ -2,18 +2,18 @@
 {% block content %}
 <section class="hero">
   <div class="wrap">
-    <h1>Custom designs from Spokane, Washington.</h1>
+    <h1>Custom sensors to meet your needs.</h1>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
+    {% include "_slideshow.html" %}
     <div class="section-head">
       <p class="eyebrow">Catalog</p>
       <h2>Products</h2>
       <p class="lede">Each listing is a full product page: photos, description, specs, manuals and checkout.</p>
     </div>
-    {% include "_slideshow.html" %}
     {% include "_product_groups.html" %}
     {% if products|length == 0 %}
       <p>No products yet. Run <code>./new-product.sh my-product</code>.</p>

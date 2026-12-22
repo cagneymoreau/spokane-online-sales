@@ -9,10 +9,6 @@ image: /assets/images/products/access-wizard-loop/loop_with_phone.webp
 gallery:
   - /assets/images/products/access-wizard-loop/loop_alone.webp
   - /assets/images/products/access-wizard/family_all_three.webp
-  - /assets/images/products/access-wizard/family_where_it_goes.webp
-  - /assets/images/products/access-wizard/family_tune_every_detail.webp
-  - /assets/images/products/access-wizard/family_every_option.webp
-  - /assets/images/products/access-wizard/family_easy_and_expert.webp
 stripe_url: ""
 # One Stripe Payment Link per option. Paste each https://buy.stripe.com/... link.
 options:
