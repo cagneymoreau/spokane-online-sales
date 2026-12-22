@@ -7,7 +7,7 @@
     {% endif %}
   </a>
   <div class="card-body">
-    {% if product.status_label %}
+    {% if product.status_label and not hide_status %}
       <p class="eyebrow">{{ product.status_label }}</p>
     {% endif %}
     <h3><a href="{{ url(product.url) }}">{{ product.title }}</a></h3>

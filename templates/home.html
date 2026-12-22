@@ -14,6 +14,7 @@
       <h2>Products</h2>
       <p class="lede">Each listing is a full product page: photos, description, specs, manuals and checkout.</p>
     </div>
+    {% set hide_status = true %}{# No availability text on the front page. #}
     {% include "_product_groups.html" %}
     {% if products|length == 0 %}
       <p>No products yet. Run <code>./new-product.sh my-product</code>.</p>
