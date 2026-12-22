@@ -6,6 +6,7 @@
     <h1>Products</h1>
     <p class="lede">Open a product for photos, specs, manuals, and checkout.</p>
   </header>
+  {% include "_slideshow.html" %}
   {% include "_product_groups.html" %}
   {% if products|length == 0 %}
     <p>No products published yet.</p>

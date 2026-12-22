@@ -1,0 +1,26 @@
+{# Slideshow and Try it button, shown above the product cards on the home page and the products page. #}
+{% if site.slides %}
+<section class="slideshow" aria-roledescription="carousel" aria-label="What Access Wizard does">
+  <div class="slides" tabindex="0">
+    {% for s in site.slides %}
+      <img src="{{ url('/assets/images/products/access-wizard/ads/' ~ s.file ~ '.webp') }}" width="1080" height="1080" alt="{{ s.alt }}"{% if loop.index > 3 %} loading="lazy"{% endif %}>
+    {% endfor %}
+  </div>
+  <div class="slide-controls" hidden>
+    <button type="button" data-go="-1" aria-label="Previous picture">&#8249;</button>
+    <button type="button" data-play aria-label="Pause the slideshow">Pause</button>
+    <span class="slide-count"></span>
+    <button type="button" data-go="1" aria-label="Next picture">&#8250;</button>
+  </div>
+</section>
+<script src="{{ url('/assets/js/slideshow.js') }}" defer></script>
+{% endif %}
+{% if site.try_it_on %}
+<div class="try-it">
+  <div>
+    <h2>Drive a car up to the gate.</h2>
+    <p>Send traffic past the sensor and use the real Access Wizard screens, in your browser. Free.</p>
+  </div>
+  <a class="btn btn-try" href="{{ url('/try/') }}">Try it</a>
+</div>
+{% endif %}

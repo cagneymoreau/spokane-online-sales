@@ -82,6 +82,11 @@ Then:
 
 `status` can be `available`, `limited` (available, limited quantity), `coming_soon`, `sold_out`, or `future` (a future project, not for sale).
 
+## Slideshow and Try it
+
+- Slideshow above the products (home and products page): the `slides:` list in `site.yaml`, pictures in `assets/images/products/access-wizard/ads/` (square `.webp`). Reorder or remove lines there.
+- Try it: the button and the `/try/` page appear only once `try_it: live` in `site.yaml` is true. The form posts to the demo Pi (`engineering/software_firmware/access_wizard_demo/hosting/README.md`). To preview before that: `TRY_IT_KEY=1x00000000000000000000AA python build.py` (Cloudflare's test key).
+
 ## Look like a real business
 
 Edit `site.yaml`:

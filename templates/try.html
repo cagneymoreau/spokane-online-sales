@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="page wrap">
+  <header class="page-head">
+    <h1>Try Access Wizard</h1>
+    <p class="lede">Send traffic past the sensor and watch the gate, beside the real product screens. Best on a computer.</p>
+  </header>
+  <form class="form" method="post" action="{{ site.try_it.signup_url }}">
+    <label>Your email
+      <input type="email" name="email" required maxlength="200" autocomplete="email">
+    </label>
+    <p class="hint">We email you a link. It opens the test drive and works for 24 hours.</p>
+    <label class="agree"><input type="checkbox" name="agree" value="yes" required> <span>{{ site.try_it.terms }}</span></label>
+    <div class="cf-turnstile" data-theme="light" data-sitekey="{{ site.try_it.turnstile_key }}"></div>
+    <noscript><p class="notice">The check that you are a person needs JavaScript turned on.</p></noscript>
+    <button class="btn btn-try" type="submit">Email me the link</button>
+    <p class="hint">We keep your email address, the time, your IP address and this agreement. See <a href="{{ url('/privacy/') }}">Privacy</a>.</p>
+  </form>
+</article>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+{% endblock %}

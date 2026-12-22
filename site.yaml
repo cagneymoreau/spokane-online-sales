@@ -19,3 +19,35 @@ owner_url: "https://cagneyamoreau.com"
 linkedin_url: ""
 # Cloudflare Web Analytics site token (visitor counts, no cookies). Empty = no counting.
 cloudflare_analytics: "74811375f7534c5194a168e868c35fad"
+
+# The free test drive ("Try it"). The button and the /try/ page stay off the site until live is true.
+# turnstile_key is the PUBLIC site key of the Cloudflare Turnstile widget. The secret key lives only on the demo Pi.
+try_it:
+  live: true
+  signup_url: "https://try.spokaneonlinesalesllc.com/signup"
+  turnstile_key: "0x4AAAAAAG8otb-fUqJiU5DW"
+  # Same words as DEMO/gateway/demo_terms.txt. Change both together, and the version line there.
+  terms: >-
+    This is for demo purposes only. I agree not to download, copy, record, save or reuse any part of this
+    demonstration, and not to use it to build or improve a competing product. The email address I gave is my own.
+
+# The slideshow at the top of the products list, in this order. Files: assets/images/products/access-wizard/ads/<file>.webp.
+# Made from the drafts in product management/access_wizard/marketing/amazon_listing/storyboard_v3/drafts/.
+# radar_bike is left out until a real bicycle recording on radar exists (that folder's README).
+slides:
+  - {file: phone_opens_the_gate, alt: "Your phone opens the gate. A car at an open gate, with the Open button on a phone."}
+  - {file: loop_or_radar, alt: "Bury a loop, or don't. A loop in the pavement beside a radar with nothing to bury."}
+  - {file: radar_car, alt: "A car comes in. You see it coming. Radar example screen."}
+  - {file: send_a_key, alt: "Send a key. It expires. Pick how long each guest can get in. Example screen."}
+  - {file: keep_your_opener, alt: "Keep your gate opener. Add your phone. Wires in where a push button would go."}
+  - {file: zero_a_month, alt: "$0 a month. No subscription, no cloud account. Your phone is the key."}
+  - {file: loop_bike, alt: "A bike crosses. The loop sees it. Buried loop example screen."}
+  - {file: set_the_hours, alt: "Set the hours. Done. Open and closed by the clock. Example screen."}
+  - {file: no_wifi, alt: "No Wi-Fi at the gate? No problem."}
+  - {file: which_way, alt: "It knows which way you went. Two loops. Example screen."}
+  - {file: rain_is_not_a_car, alt: "Rain is not a car. Radar that follows the weather."}
+  - {file: still_inside, alt: "It knows who's still inside. Two loops. Example screen."}
+  - {file: sees_the_car, alt: "It sees the car, and how far. Radar, live on your phone. Example screen."}
+  - {file: loop_grade, alt: "Your loop gets a grade. From 1, good, to 5, not working."}
+  - {file: count_the_garage, alt: "Count the garage. Two loops. In, out and inside. Example screen."}
+  - {file: ask_ai, alt: "Ask AI about your gate. Hand it your settings file. You decide what changes."}

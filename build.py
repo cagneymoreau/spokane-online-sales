@@ -180,6 +180,11 @@ def main() -> None:
     baseurl = os.environ.get("BASEURL", site.get("baseurl") or "")
     site["baseurl"] = baseurl
     site["year"] = date.today().year
+    # The Try it button and page appear once try_it.live is true in site.yaml. TRY_IT_KEY and TRY_IT_URL are for testing.
+    try_it = site.setdefault("try_it", {})
+    try_it["turnstile_key"] = os.environ.get("TRY_IT_KEY", try_it.get("turnstile_key") or "")
+    try_it["signup_url"] = os.environ.get("TRY_IT_URL", try_it.get("signup_url") or "")
+    site["try_it_on"] = bool((try_it.get("live") or "TRY_IT_KEY" in os.environ) and try_it["turnstile_key"] and try_it["signup_url"])
 
     env = Environment(
         loader=FileSystemLoader(str(TEMPLATES)),
@@ -233,6 +238,9 @@ def main() -> None:
         ),
         "404.html": ("404.html", {"page": {"title": "Page not found", "url": "/404.html"}}),
     }
+
+    if site["try_it_on"]:
+        pages["try/index.html"] = ("try.html", {"page": {"title": "Try it", "url": "/try/"}})
 
     for rel, (template_name, ctx) in pages.items():
         html = env.get_template(template_name).render(**ctx)
